@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Main App Theme using M3 DayNight (no action bar) -->
+    <style name="Theme.AstroRudra" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Make the status bar transparent -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <!-- Light-status-bar icons (dark icons) -->
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <!-- Splash Screen Theme -->
+    <style name="Theme.AstroRudra.Splash" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- White background during splash -->
+        <item name="android:windowBackground">@color/white</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+
+</resources>

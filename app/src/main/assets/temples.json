@@ -1,0 +1,29 @@
+[
+  {
+    "id": "srisailam",
+    "name": "Srisailam",
+    "lat": 16.0780,
+    "lng": 78.8636,
+    "establishedYear": "Ancient",
+    "importance": "One of the twelve Jyotirlingas. Important Shaiva site with rich stala purana.",
+    "short": "Ancient Shiva temple & pilgrimage site",
+    "overview": "Srisailam is an ancient temple center dedicated to Lord Shiva (Mallikarjuna). The complex contains a rich history and stala-purana about the descent of the Ganga and Shiva's role as protector and transformer.",
+    "stalaPurana": [
+      "Legend of Mallikarjuna slaying a demon and the founding of the lingam.",
+      "Stories about the penance of the goddess and river blessings."
+    ]
+  },
+  {
+    "id": "tirupati",
+    "name": "Tirupati (Tirumala)",
+    "lat": 13.6833,
+    "lng": 79.3500,
+    "establishedYear": "Medieval",
+    "importance": "Major Vaishnava temple — Venkateswara",
+    "short": "Tirumala Venkateswara temple",
+    "overview": "Tirupati is one of the most visited pilgrimage centers in India, dedicated to Lord Venkateswara. Rich history, inscriptions and bhakti literature surround this temple.",
+    "stalaPurana": [
+      "Legend of Lord Venkateswara's appearance to save the world and the ties to local kings."
+    ]
+  }
+]

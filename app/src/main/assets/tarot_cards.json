@@ -1,0 +1,30 @@
+[
+  {
+    "id": "0",
+    "name": "The Fool",
+    "upright": "New beginnings, spontaneity, leap of faith, openness to adventure.",
+    "reversed": "Recklessness, hesitation, poor planning, need for caution.",
+    "keywords": ["beginnings","trust","adventure"]
+  },
+  {
+    "id": "1",
+    "name": "The Magician",
+    "upright": "Power, resourcefulness, manifestation, focused will.",
+    "reversed": "Manipulation, untapped skills, scattered energy.",
+    "keywords": ["power","skill"]
+  },
+  {
+    "id": "2",
+    "name": "The High Priestess",
+    "upright": "Intuition, inner voice, mystery, subtle knowledge.",
+    "reversed": "Disconnect from intuition, secrets revealed, withheld info.",
+    "keywords": ["intuition","mystery"]
+  },
+  {
+    "id": "3",
+    "name": "The Empress",
+    "upright": "Abundance, creativity, nurture, fertility.",
+    "reversed": "Creative blocks, dependence, stagnation.",
+    "keywords": ["nurture","abundance"]
+  }
+]

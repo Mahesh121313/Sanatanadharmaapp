@@ -1,0 +1,173 @@
+[
+  {
+    "id": "shiva",
+    "title": "Shiva Purana",
+    "short": "Legends of Shiva — ascetic power, meditation and transformation.",
+    "overview": "The Shiva Purana collects stories and teachings about Lord Shiva. Shiva represents transformation — the energy that dissolves old patterns to enable new growth. The text explores renunciation (tapasya), the dynamics between asceticism and household life, the descent of the Ganga, Shiva’s cosmic dance (tandava), and symbolic stories that teach self-mastery, compassion and balance.",
+    "keyStories": [
+      {
+        "title": "Ganga's Descent",
+        "text": "Legend tells that when the celestial river Ganga was released to earth with great force, her torrents threatened to destroy the world. To save creation, Shiva received Ganga into his matted locks (jata) and gently released her in many delicate streams. The episode symbolises disciplined containment — spiritual practice is the container that safely transforms powerful energies."
+      },
+      {
+        "title": "Shiva & Parvati",
+        "text": "Parvati undertakes severe austerities to win Shiva's attention. Their union represents the union of opposites: renunciation and engaged life. Parvati's devotion humanises Shiva's asceticism; Shiva's calm supports Parvati's action. The story teaches that spiritual life includes both inner discipline and compassionate engagement."
+      },
+      {
+        "title": "Tandava — The Cosmic Dance",
+        "text": "Shiva's dance is often read as a metaphor for the cycles of creation, preservation and dissolution. The tandava compresses cosmic rhythm into dramatic movement: destruction is not nihilism but a clearing — the precondition for fresh creation and renewal."
+      }
+    ],
+    "themes": ["Meditation", "Transformation", "Austerity", "Compassion"],
+    "practices": ["Chant 'Om Namah Shivaya' mindfully (5–11 repetitions)", "Daily 5-minute seated breath awareness", "Contemplation on letting go of one small habit"],
+    "media": []
+  },
+
+  {
+    "id": "vishnu",
+    "title": "Vishnu Purana",
+    "short": "Stories of Vishnu & his avatars: protection, duty and righteous action.",
+    "overview": "Vishnu is the preserver — he descends as avatars when cosmic order (dharma) falters. The Vishnu Purana narrates origin stories, the duties of kings and gods, and the avataric interventions (Rama, Krishna) that teach moral action through narrative. These stories guide conduct, leadership and devotion.",
+    "keyStories": [
+      {
+        "title": "Rama — The Ideal King",
+        "text": "Rama's life is a study in duty and sacrifice. Even when exiled from his throne, Rama honours dharma — duty to family, truth and kingdom — placing collective well-being above personal comfort. His choices pose hard moral questions and show leadership tempered by compassion and restraint."
+      },
+      {
+        "title": "Krishna & Govardhana",
+        "text": "When Indra sent torrential rains to punish villagers, Krishna asked them to worship Govardhana hill instead. To protect the village, Krishna lifted the entire hill on his finger and sheltered the people. The story celebrates community protection, love for nature and the courageous defence of the vulnerable."
+      }
+    ],
+    "themes": ["Dharma", "Devotion", "Leadership", "Protection"],
+    "practices": ["Listen to a short bhajan (3–5 minutes)", "Reflect on one compassionate act to perform today", "Consider a daily 2-minute gratitude practice"],
+    "media": []
+  },
+
+  {
+    "id": "bhagavata",
+    "title": "Bhagavata Purana",
+    "short": "Devotional tales centred on Krishna and bhakti (devotion).",
+    "overview": "The Bhagavata Purana (Srimad Bhagavatam) is a devotional classic full of Krishna's life, teachings and leelas (divine play). It emphasises bhakti — loving devotion — as a path to liberation. Its narratives range from cosmic myths to intimate pastoral scenes of youthful Krishna.",
+    "keyStories": [
+      {
+        "title": "Krishna's Childhood Leelas",
+        "text": "Stories of young Krishna — his mischief, his butter-stealing, and his protection of villagers — are told with warmth and symbolic depth. They teach that divine play hides deep wisdom: love, joy and the right use of power."
+      }
+    ],
+    "themes": ["Bhakti", "Love", "Divine Play"],
+    "practices": ["Sing or listen to a short bhajan", "Reflect on a small act of loving-kindness"],
+    "media": []
+  },
+
+  {
+    "id": "markandeya",
+    "title": "Markandeya Purana",
+    "short": "Contains the Devi Mahatmya and many goddess-centered stories.",
+    "overview": "The Markandeya Purana includes important stotras and the Devi Mahatmya — a foundational text for goddess worship. It offers narratives that celebrate the feminine divine, the power of devotion and the triumph of good over destructive forces.",
+    "keyStories": [
+      {
+        "title": "Devi Mahatmya (short)",
+        "text": "A cycle of episodes where the Goddess defeats various demons, each episode symbolising the overthrow of a particular inner or outer tyranny. The narrative celebrates courage and the protective power of the divine mother."
+      }
+    ],
+    "themes": ["Divine Feminine", "Courage", "Devotion"],
+    "practices": ["Offer a short prayer to the feminine divine", "Reflect on protective qualities in life"],
+    "media": []
+  },
+
+  {
+    "id": "skanda",
+    "title": "Skanda Purana",
+    "short": "Legends of Kartikeya (Skanda) and pilgrimage lore.",
+    "overview": "Skanda Purana is one of the largest Puranas, dealing with Kartikeya (also called Skanda or Murugan), places of pilgrimage, and ritual practices. It blends mythic narrative with guides for holy sites and rites.",
+    "keyStories": [
+      {
+        "title": "Birth of Skanda",
+        "text": "Skanda's origin narratives show how divine power is mobilised to defeat chaos. His stories are connected to rites that protect communities and mark rites of passage."
+      }
+    ],
+    "themes": ["Pilgrimage", "Ritual", "Heroic Devotion"],
+    "practices": ["Visit or learn about a local pilgrimage site", "Practice a short protective chant"],
+    "media": []
+  },
+
+  {
+    "id": "padma",
+    "title": "Padma Purana",
+    "short": "Cosmology, temple lore and pilgrimage guidance.",
+    "overview": "Padma Purana covers many themes: cosmology, temple rituals, and guidance for pilgrimage. It preserves stories used in temple traditions and emphasizes the practical aspects of devotion in public life.",
+    "keyStories": [
+      {
+        "title": "Temple Legends (summary)",
+        "text": "Padma includes narratives that explain the origins and significance of sacred places and rituals, instructing devotees on meaning and conduct."
+      }
+    ],
+    "themes": ["Temple Lore", "Pilgrimage", "Practice"],
+    "practices": ["Learn about one local temple's origin story", "Meditate for five minutes on sacredness of place"],
+    "media": []
+  },
+
+  {
+    "id": "garuda",
+    "title": "Garuda Purana",
+    "short": "Teachings on death rites, afterlife and ethical living.",
+    "overview": "Garuda Purana contains teachings on death rites, the afterlife, and moral instruction. While sometimes read for its descriptions of post-death processes, it also offers practical moral guidance about ethical conduct and ritual responsibilities.",
+    "keyStories": [
+      {
+        "title": "Rituals and Ethics",
+        "text": "Selections describe correct rites for funerary practice and ethical living — intended to orient families toward respectful conduct during loss and transition."
+      }
+    ],
+    "themes": ["Ritual", "Ethics", "Mortality"],
+    "practices": ["Reflect on one respectful action you can take for elders or the community", "Read a short passage on ethical living"],
+    "media": []
+  },
+
+  {
+    "id": "matsya",
+    "title": "Matsya Purana",
+    "short": "Connected to the Matsya (fish) avatar and cosmological narratives.",
+    "overview": "Matsya Purana includes cosmological accounts and stories related to the Matsya avatar (a fish) of Vishnu. It contains material on rites, genealogies and compact mythic episodes that speak to cycles of renewal.",
+    "keyStories": [
+      {
+        "title": "Matsya & the Great Flood",
+        "text": "The fish avatar warns Manu (the archetypal human) of an approaching deluge and helps preserve life — a mythic motif of preservation through timely guidance."
+      }
+    ],
+    "themes": ["Preservation", "Cosmology", "Ritual"],
+    "practices": ["Read a short myth and reflect on preservation in life", "Consider small acts that protect community resources"],
+    "media": []
+  },
+
+  {
+    "id": "kurma",
+    "title": "Kurma Purana",
+    "short": "Linked to the Kurma (tortoise) avatar; world-stability themes.",
+    "overview": "Kurma Purana contains diverse material: cosmology, theology and stories associated with the Kurma avatar (tortoise) of Vishnu. It often highlights the idea of support — what stabilises the world — and the importance of steady service.",
+    "keyStories": [
+      {
+        "title": "Churning of the Ocean (brief)",
+        "text": "The Kurma avatar supports the churning of the ocean on which gods and demons cooperate — an allegory for the joint efforts (and conflicts) needed to create treasures and spiritual insight."
+      }
+    ],
+    "themes": ["Stability", "Cooperation", "Cosmology"],
+    "practices": ["Group service or community action", "Reflect on steady work that supports others"],
+    "media": []
+  },
+
+  {
+    "id": "brahmavaivarta",
+    "title": "Brahma Vaivarta Purana",
+    "short": "Contains devotional episodes and theological reflections.",
+    "overview": "The Brahma Vaivarta Purana contains devotional material, cosmological theories and stories that emphasise the playful, manifest nature of the divine. It explores relationships among gods, humans and nature with devotional warmth.",
+    "keyStories": [
+      {
+        "title": "Devotional Episodes",
+        "text": "Stories that explore creation, love and devotion — often emphasising the approachable, loving presence of divinity in daily life."
+      }
+    ],
+    "themes": ["Devotion", "Creation", "Relationality"],
+    "practices": ["Short daily prayer for three days", "Reflect on a relationship where kindness can be deepened"],
+    "media": []
+  }
+]

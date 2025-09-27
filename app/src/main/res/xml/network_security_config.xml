@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- For debugging on LAN only: allow cleartext for local addresses -->
+    <base-config cleartextTrafficPermitted="true" />
+    <!-- OR restrict to the exact lan IP:
+    <domain-config cleartextTrafficPermitted="true">
+        <domain>192.168.31.175</domain>
+    </domain-config>
+    -->
+</network-security-config>
